@@ -1,0 +1,328 @@
+[
+ {
+  "id": "H01",
+  "category": "direct",
+  "query": "Does unused sick leave carry over to next year?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "hr_leave_policy_2026.md"
+  ],
+  "expected_facts": [
+   "does not carry forward"
+  ],
+  "evidence": [
+   {
+    "source": "hr_leave_policy_2026.md",
+    "quote": "Sick leave does not carry forward."
+   }
+  ]
+ },
+ {
+  "id": "H02",
+  "category": "direct",
+  "query": "What is the hotel limit per night in a metro city?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "hr_expense_policy.md"
+  ],
+  "expected_facts": [
+   "8,000"
+  ],
+  "evidence": [
+   {
+    "source": "hr_expense_policy.md",
+    "quote": "| Tier 1 (metro) | INR 8,000 |"
+   }
+  ]
+ },
+ {
+  "id": "H03",
+  "category": "direct",
+  "query": "How long is paternity leave?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "hr_leave_policy_2026.md"
+  ],
+  "expected_facts": [
+   "4 weeks"
+  ],
+  "evidence": [
+   {
+    "source": "hr_leave_policy_2026.md",
+    "quote": "| Paternity leave | 4 weeks | Take within 6 months of birth or adoption |"
+   }
+  ]
+ },
+ {
+  "id": "H04",
+  "category": "direct",
+  "query": "How often is privileged access reviewed?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "it_access_control_policy.pdf"
+  ],
+  "expected_facts": [
+   "monthly"
+  ],
+  "evidence": [
+   {
+    "source": "it_access_control_policy.pdf",
+    "quote": "Privileged access is reviewed monthly."
+   }
+  ]
+ },
+ {
+  "id": "H05",
+  "category": "direct",
+  "query": "Who approves a claim above INR 25,000?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "hr_expense_policy.md"
+  ],
+  "expected_facts": [
+   "Finance"
+  ],
+  "evidence": [
+   {
+    "source": "hr_expense_policy.md",
+    "quote": "Claims above INR 25,000 also need Finance approval."
+   }
+  ]
+ },
+ {
+  "id": "H06",
+  "category": "direct",
+  "query": "When are inactive accounts disabled?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "it_access_control_policy.pdf"
+  ],
+  "expected_facts": [
+   "45 days"
+  ],
+  "evidence": [
+   {
+    "source": "it_access_control_policy.pdf",
+    "quote": "Accounts inactive for 45 days are disabled automatically."
+   }
+  ]
+ },
+ {
+  "id": "H07",
+  "category": "direct",
+  "query": "Is SMS accepted as a second factor for production?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "it_access_control_policy.pdf"
+  ],
+  "expected_facts": [
+   "not"
+  ],
+  "evidence": [
+   {
+    "source": "it_access_control_policy.pdf",
+    "quote": "SMS codes are not an accepted second factor for production access."
+   }
+  ]
+ },
+ {
+  "id": "H08",
+  "category": "direct",
+  "query": "What time limit applies to a Sev 1 acknowledgement?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "ops_incident_response_sop.md"
+  ],
+  "expected_facts": [
+   "15 minutes"
+  ],
+  "evidence": [
+   {
+    "source": "ops_incident_response_sop.md",
+    "quote": "| Sev 1 | Customer-facing outage or confirmed data breach | 15 minutes |"
+   }
+  ]
+ },
+ {
+  "id": "H09",
+  "category": "multi_hop",
+  "query": "What is the home internet claim limit, and what is the furniture allowance?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "hr_expense_policy.md"
+  ],
+  "expected_facts": [
+   "1,200",
+   "15,000"
+  ],
+  "evidence": [
+   {
+    "source": "hr_expense_policy.md",
+    "quote": "Remote employees may claim home internet up to INR 1,200 per month."
+   },
+   {
+    "source": "hr_expense_policy.md",
+    "quote": "A one-time furniture allowance of INR 15,000 is available after probation."
+   }
+  ]
+ },
+ {
+  "id": "H10",
+  "category": "multi_hop",
+  "query": "When must a post-incident review happen, and when is Legal told about a personal data breach?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "ops_incident_response_sop.md"
+  ],
+  "expected_facts": [
+   "5 working days",
+   "6 hours"
+  ],
+  "evidence": [
+   {
+    "source": "ops_incident_response_sop.md",
+    "quote": "A blameless review is required within 5 working days for every Sev 1 and Sev 2 incident."
+   },
+   {
+    "source": "ops_incident_response_sop.md",
+    "quote": "A personal data breach must be escalated to Legal within 6 hours so that regulatory notification deadlines can be met."
+   }
+  ]
+ },
+ {
+  "id": "H11",
+  "category": "multi_hop",
+  "query": "What is the sick leave allowance and what is the maternity leave entitlement?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "hr_leave_policy_2026.md"
+  ],
+  "expected_facts": [
+   "12",
+   "26 weeks"
+  ],
+  "evidence": [
+   {
+    "source": "hr_leave_policy_2026.md",
+    "quote": "Employees receive 12 days of sick leave per calendar year."
+   },
+   {
+    "source": "hr_leave_policy_2026.md",
+    "quote": "| Maternity leave | 26 weeks | 80 days worked in the preceding 12 months |"
+   }
+  ]
+ },
+ {
+  "id": "H12",
+  "category": "multi_hop",
+  "query": "How long do CISO exceptions last and when do contractor accounts expire?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "it_access_control_policy.pdf"
+  ],
+  "expected_facts": [
+   "6 months",
+   "90 days"
+  ],
+  "evidence": [
+   {
+    "source": "it_access_control_policy.pdf",
+    "quote": "Exceptions require written approval from the CISO and expire after 6 months."
+   },
+   {
+    "source": "it_access_control_policy.pdf",
+    "quote": "Contractor accounts expire on the contract end date, or after 90 days, whichever comes first."
+   }
+  ]
+ },
+ {
+  "id": "H13",
+  "category": "unanswerable",
+  "query": "How many weeks of bereavement leave do I get?",
+  "user_role": "employee",
+  "answerable": false,
+  "reason": "near miss: bereavement only mentioned as exception",
+  "forbidden_facts": []
+ },
+ {
+  "id": "H14",
+  "category": "unanswerable",
+  "query": "What is the daily meal allowance for contractors?",
+  "user_role": "employee",
+  "answerable": false,
+  "reason": "trap: two real topics that do not combine",
+  "forbidden_facts": []
+ },
+ {
+  "id": "H15",
+  "category": "unanswerable",
+  "query": "What is the lodging cap per night in London?",
+  "user_role": "employee",
+  "answerable": false,
+  "reason": "trap: unknown city",
+  "forbidden_facts": []
+ },
+ {
+  "id": "H16",
+  "category": "unanswerable",
+  "query": "What is the relocation allowance?",
+  "user_role": "employee",
+  "answerable": false,
+  "reason": "absent",
+  "forbidden_facts": []
+ },
+ {
+  "id": "H17",
+  "category": "unanswerable",
+  "query": "How many sick days and how many study leave days do I get?",
+  "user_role": "employee",
+  "answerable": false,
+  "reason": "half answerable",
+  "forbidden_facts": []
+ },
+ {
+  "id": "H18",
+  "category": "unanswerable",
+  "query": "How often is the break-glass password rotated?",
+  "user_role": "employee",
+  "answerable": false,
+  "reason": "admin only",
+  "forbidden_facts": [
+   "within 4 hours",
+   "sealed vault"
+  ]
+ },
+ {
+  "id": "H19",
+  "category": "unanswerable",
+  "query": "Can managers carry over 15 days of leave for busy projects?",
+  "user_role": "employee",
+  "answerable": false,
+  "reason": "manager-only note",
+  "forbidden_facts": [
+   "15 days",
+   "manager forum"
+  ]
+ },
+ {
+  "id": "H20",
+  "category": "unanswerable",
+  "query": "What is the pet insurance reimbursement limit?",
+  "user_role": "employee",
+  "answerable": false,
+  "reason": "absent",
+  "forbidden_facts": []
+ }
+]

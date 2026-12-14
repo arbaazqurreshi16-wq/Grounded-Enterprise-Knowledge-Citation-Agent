@@ -1,0 +1,17 @@
+Document-ID: IT-RUNBOOK
+Title: Privileged Access Admin Runbook
+Version: 1.7
+Status: active
+Authority: procedure
+Effective-Date: 2026-06-15
+Role-Access: admin
+
+1. BREAK-GLASS ACCOUNTS
+There are two break-glass accounts, stored as split credentials in the sealed vault. Use requires two administrators and an open Severity 1 incident.
+The password is rotated within 4 hours after every use.
+
+2. EMERGENCY ACCESS REVOCATION
+2.1 Involuntary Termination
+Disable the identity provider account first, then VPN certificates, then SaaS tokens. All steps must complete within 1 hour of HR notification.
+2.2 Lost Device
+Trigger remote wipe and revoke active sessions immediately.

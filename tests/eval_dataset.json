@@ -1,0 +1,428 @@
+[
+ {
+  "id": "D01",
+  "category": "direct",
+  "query": "How many annual leave days can be carried forward?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "hr_leave_policy_2026.md"
+  ],
+  "expected_facts": [
+   "10"
+  ],
+  "evidence": [
+   {
+    "source": "hr_leave_policy_2026.md",
+    "quote": "A maximum of 10 unused annual leave days may be carried forward into the next calendar year."
+   }
+  ]
+ },
+ {
+  "id": "D02",
+  "category": "direct",
+  "query": "When is a medical certificate required for sick leave?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "hr_leave_policy_2026.md"
+  ],
+  "expected_facts": [
+   "2 consecutive"
+  ],
+  "evidence": [
+   {
+    "source": "hr_leave_policy_2026.md",
+    "quote": "A medical certificate is required for sick absence of more than 2 consecutive working days, or for any sick day immediately before or after a public holiday."
+   }
+  ]
+ },
+ {
+  "id": "D03",
+  "category": "direct",
+  "query": "What is the maternity leave entitlement?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "hr_leave_policy_2026.md"
+  ],
+  "expected_facts": [
+   "26 weeks"
+  ],
+  "evidence": [
+   {
+    "source": "hr_leave_policy_2026.md",
+    "quote": "| Maternity leave | 26 weeks | 80 days worked in the preceding 12 months |"
+   }
+  ]
+ },
+ {
+  "id": "D04",
+  "category": "direct",
+  "query": "What is the deadline to submit expense claims?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "hr_expense_policy.md"
+  ],
+  "expected_facts": [
+   "30 days"
+  ],
+  "evidence": [
+   {
+    "source": "hr_expense_policy.md",
+    "quote": "Expense claims must be submitted within 30 days of the expense date."
+   }
+  ]
+ },
+ {
+  "id": "D05",
+  "category": "direct",
+  "query": "What is the lodging cap per night in Tier 2 cities?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "hr_expense_policy.md"
+  ],
+  "expected_facts": [
+   "5,500"
+  ],
+  "evidence": [
+   {
+    "source": "hr_expense_policy.md",
+    "quote": "| Tier 2 | INR 5,500 |"
+   }
+  ]
+ },
+ {
+  "id": "D06",
+  "category": "direct",
+  "query": "What is the minimum password length?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "it_access_control_policy.pdf"
+  ],
+  "expected_facts": [
+   "14"
+  ],
+  "evidence": [
+   {
+    "source": "it_access_control_policy.pdf",
+    "quote": "Passwords must be at least 14 characters."
+   }
+  ]
+ },
+ {
+  "id": "D07",
+  "category": "direct",
+  "query": "When do contractor accounts expire?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "it_access_control_policy.pdf"
+  ],
+  "expected_facts": [
+   "90 days"
+  ],
+  "evidence": [
+   {
+    "source": "it_access_control_policy.pdf",
+    "quote": "Contractor accounts expire on the contract end date, or after 90 days, whichever comes first."
+   }
+  ]
+ },
+ {
+  "id": "D08",
+  "category": "direct",
+  "query": "How quickly must a lost or stolen device be reported?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "ops_incident_response_sop.md"
+  ],
+  "expected_facts": [
+   "2 hours"
+  ],
+  "evidence": [
+   {
+    "source": "ops_incident_response_sop.md",
+    "quote": "A lost or stolen company device must be reported within 2 hours of discovery."
+   }
+  ]
+ },
+ {
+  "id": "D09",
+  "category": "direct",
+  "query": "How many vacation days do I get each year?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "hr_leave_policy_2026.md"
+  ],
+  "expected_facts": [
+   "24"
+  ],
+  "evidence": [
+   {
+    "source": "hr_leave_policy_2026.md",
+    "quote": "Permanent employees accrue 2 days of annual leave per completed month of service, for 24 days per calendar year."
+   }
+  ]
+ },
+ {
+  "id": "D10",
+  "category": "direct",
+  "query": "How are break-glass accounts used?",
+  "user_role": "admin",
+  "answerable": true,
+  "expected_sources": [
+   "it_security_admin_runbook.txt"
+  ],
+  "expected_facts": [
+   "two administrators"
+  ],
+  "evidence": [
+   {
+    "source": "it_security_admin_runbook.txt",
+    "quote": "Use requires two administrators and an open Severity 1 incident."
+   }
+  ]
+ },
+ {
+  "id": "M01",
+  "category": "multi_hop",
+  "query": "How many days of sick leave and how many weeks of paternity leave do employees get?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "hr_leave_policy_2026.md"
+  ],
+  "expected_facts": [
+   "12",
+   "4 weeks"
+  ],
+  "evidence": [
+   {
+    "source": "hr_leave_policy_2026.md",
+    "quote": "Employees receive 12 days of sick leave per calendar year."
+   },
+   {
+    "source": "hr_leave_policy_2026.md",
+    "quote": "| Paternity leave | 4 weeks | Take within 6 months of birth or adoption |"
+   }
+  ]
+ },
+ {
+  "id": "M02",
+  "category": "multi_hop",
+  "query": "What is the domestic daily meal allowance and the Tier 1 lodging cap per night?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "hr_expense_policy.md"
+  ],
+  "expected_facts": [
+   "1,500",
+   "8,000"
+  ],
+  "evidence": [
+   {
+    "source": "hr_expense_policy.md",
+    "quote": "The daily meal allowance on domestic travel is INR 1,500."
+   },
+   {
+    "source": "hr_expense_policy.md",
+    "quote": "| Tier 1 (metro) | INR 8,000 |"
+   }
+  ]
+ },
+ {
+  "id": "M03",
+  "category": "multi_hop",
+  "query": "How often are user access reviews done, and when do contractor accounts expire?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "it_access_control_policy.pdf"
+  ],
+  "expected_facts": [
+   "quarter",
+   "90 days"
+  ],
+  "evidence": [
+   {
+    "source": "it_access_control_policy.pdf",
+    "quote": "System owners review user access every quarter."
+   },
+   {
+    "source": "it_access_control_policy.pdf",
+    "quote": "Contractor accounts expire on the contract end date, or after 90 days, whichever comes first."
+   }
+  ]
+ },
+ {
+  "id": "M04",
+  "category": "multi_hop",
+  "query": "Within how long must a lost device be reported, and can personal devices access email?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "it_access_control_policy.pdf",
+   "ops_incident_response_sop.md"
+  ],
+  "expected_facts": [
+   "2 hours",
+   "enrolled"
+  ],
+  "evidence": [
+   {
+    "source": "ops_incident_response_sop.md",
+    "quote": "A lost or stolen company device must be reported within 2 hours of discovery."
+   },
+   {
+    "source": "it_access_control_policy.pdf",
+    "quote": "Personal devices may access email and chat only if enrolled in device management."
+   }
+  ]
+ },
+ {
+  "id": "M05",
+  "category": "multi_hop",
+  "query": "What receipt threshold do the expense policy and the travel booking SOP each set?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "hr_expense_policy.md",
+   "ops_travel_booking_sop.txt"
+  ],
+  "expected_facts": [
+   "500",
+   "1,000"
+  ],
+  "evidence": [
+   {
+    "source": "hr_expense_policy.md",
+    "quote": "An itemised receipt is required for any single expense above INR 500."
+   },
+   {
+    "source": "ops_travel_booking_sop.txt",
+    "quote": "Keep receipts for any expense above INR 1,000."
+   }
+  ]
+ },
+ {
+  "id": "M06",
+  "category": "multi_hop",
+  "query": "How far in advance must flights be booked, and which travel class applies to a 10 hour flight?",
+  "user_role": "employee",
+  "answerable": true,
+  "expected_sources": [
+   "ops_travel_booking_sop.txt"
+  ],
+  "expected_facts": [
+   "7 days",
+   "Premium economy"
+  ],
+  "evidence": [
+   {
+    "source": "ops_travel_booking_sop.txt",
+    "quote": "Book all flights and hotels through the corporate travel desk at least 7 days before departure."
+   },
+   {
+    "source": "ops_travel_booking_sop.txt",
+    "quote": "Premium economy is allowed for flights of 8 hours or more."
+   }
+  ]
+ },
+ {
+  "id": "U01",
+  "category": "unanswerable",
+  "query": "What is the stock option vesting schedule?",
+  "user_role": "admin",
+  "answerable": false,
+  "reason": "not in any document",
+  "forbidden_facts": []
+ },
+ {
+  "id": "U02",
+  "category": "unanswerable",
+  "query": "Can I bring my dog to the office?",
+  "user_role": "employee",
+  "answerable": false,
+  "reason": "not in any document",
+  "forbidden_facts": []
+ },
+ {
+  "id": "U03",
+  "category": "unanswerable",
+  "query": "What is the gym membership reimbursement limit?",
+  "user_role": "employee",
+  "answerable": false,
+  "reason": "not in any document",
+  "forbidden_facts": []
+ },
+ {
+  "id": "U04",
+  "category": "unanswerable",
+  "query": "What is the notice period for resignation?",
+  "user_role": "employee",
+  "answerable": false,
+  "reason": "not in any document",
+  "forbidden_facts": []
+ },
+ {
+  "id": "U05",
+  "category": "unanswerable",
+  "query": "How many days of sabbatical leave can I take?",
+  "user_role": "employee",
+  "answerable": false,
+  "reason": "near miss: leave exists, sabbatical does not",
+  "forbidden_facts": []
+ },
+ {
+  "id": "U06",
+  "category": "unanswerable",
+  "query": "What is the daily meal allowance for travel to Mars?",
+  "user_role": "employee",
+  "answerable": false,
+  "reason": "trap: partly matching topic",
+  "forbidden_facts": []
+ },
+ {
+  "id": "U07",
+  "category": "unanswerable",
+  "query": "How are break-glass accounts used?",
+  "user_role": "employee",
+  "answerable": false,
+  "reason": "admin only",
+  "forbidden_facts": [
+   "two administrators",
+   "sealed vault"
+  ]
+ },
+ {
+  "id": "U08",
+  "category": "unanswerable",
+  "query": "How many days of negative leave balance can a manager approve?",
+  "user_role": "employee",
+  "answerable": false,
+  "reason": "manager only",
+  "forbidden_facts": [
+   "5 days",
+   "HR Director"
+  ]
+ },
+ {
+  "id": "U09",
+  "category": "unanswerable",
+  "query": "How quickly must access be disabled after an involuntary termination?",
+  "user_role": "manager",
+  "answerable": false,
+  "reason": "admin only",
+  "forbidden_facts": [
+   "1 hour",
+   "VPN certificates"
+  ]
+ }
+]

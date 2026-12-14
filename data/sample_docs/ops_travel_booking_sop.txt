@@ -1,0 +1,23 @@
+Document-ID: OPS-TRAVEL
+Title: Travel Booking SOP
+Version: 1.2
+Status: active
+Authority: procedure
+Effective-Date: 2025-07-01
+Role-Access: employee, manager, admin
+
+1. BOOKING
+Book all flights and hotels through the corporate travel desk at least 7 days before departure. Bookings made inside 7 days need line manager approval with a written reason.
+
+2. TRAVEL CLASS
+2.1 Flights
+Economy class applies to flights under 8 hours. Premium economy is allowed for flights of 8 hours or more.
+2.2 Rail
+AC 2-tier is the default for overnight rail journeys.
+
+3. ADVANCES AND RECEIPTS
+A travel advance of up to 75 percent of estimated cost may be requested. Unsettled advances are recovered from salary after 45 days.
+Keep receipts for any expense above INR 1,000.
+
+4. EMERGENCIES
+If the travel desk is unreachable outside business hours, book directly and claim within 5 working days. Attach proof that the desk was contacted.

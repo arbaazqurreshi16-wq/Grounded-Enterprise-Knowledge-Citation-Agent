@@ -1,0 +1,16 @@
+Document-ID: HR-NOTES
+Title: Manager FAQ (informal notes)
+Version: 0.3
+Status: draft
+Authority: note
+Effective-Date: 2024-11-12
+Role-Access: manager, admin
+
+1. LEAVE QUESTIONS
+Unofficial notes collected from a manager forum. Not reviewed by HR.
+- Carry forward: you can let people carry over 15 days if the project was busy.
+- Medical certificate: we normally ask only after 3 days.
+
+2. EXPENSE QUESTIONS
+- Receipts: anything under INR 1,000 is fine without one.
+- Late claims: Finance usually accepts up to 90 days if you email them.
